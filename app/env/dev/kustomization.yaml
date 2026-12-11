@@ -7,6 +7,6 @@ resources:
 namespace: guestbook-simple-dev
 
 images:
-- name: ghcr.io/<user>/guestbook
-  newName: ghcr.io/<user>/guestbook
+- name: ghcr.io/ivanpasq/guestbook
+  newName: ghcr.io/ivanpasq/guestbook
   newTag: v0.0.1
